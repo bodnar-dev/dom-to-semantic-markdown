@@ -567,14 +567,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"form-data@npm:^4.0.0":
+"form-data@https://patch.socket.dev/patch/npm/form-data/4.0.0/a3c07f4a-e043-4e81-aa86-73ea1ad3f45f/3c0c8759-45e8-432d-98a2-6518571ed521/form-data-4.0.0.tgz":
   version: 4.0.0
-  resolution: "form-data@npm:4.0.0"
+  resolution: "form-data@https://patch.socket.dev/patch/npm/form-data/4.0.0/a3c07f4a-e043-4e81-aa86-73ea1ad3f45f/3c0c8759-45e8-432d-98a2-6518571ed521/form-data-4.0.0.tgz"
   dependencies:
     asynckit: "npm:^0.4.0"
     combined-stream: "npm:^1.0.8"
     mime-types: "npm:^2.1.12"
-  checksum: 10c0/cb6f3ac49180be03ff07ba3ff125f9eba2ff0b277fb33c7fc47569fc5e616882c5b1c69b9904c4c4187e97dd0419dd03b134174756f296dec62041e6527e2c6e
+  checksum: 10c0/8c2d15eed6fdc23a6321202331b433b74e1080442476958b98bd8491f793ba263ebf2d2b6b5cd0805f38dc3a77cac19df93cb7225bd306dce57248a18aafeacf
   languageName: node
   linkType: hard
 
@@ -1231,9 +1231,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:^7.4.3":
+"tar@https://patch.socket.dev/patch/npm/tar/7.4.3/744ab842-285d-4459-a689-23ba9d31347a/8170b85c-f8a8-4ed8-b7a7-18645ada2dcf/tar-7.4.3.tgz":
   version: 7.4.3
-  resolution: "tar@npm:7.4.3"
+  resolution: "tar@https://patch.socket.dev/patch/npm/tar/7.4.3/744ab842-285d-4459-a689-23ba9d31347a/8170b85c-f8a8-4ed8-b7a7-18645ada2dcf/tar-7.4.3.tgz"
   dependencies:
     "@isaacs/fs-minipass": "npm:^4.0.0"
     chownr: "npm:^3.0.0"
@@ -1241,7 +1241,7 @@ __metadata:
     minizlib: "npm:^3.0.1"
     mkdirp: "npm:^3.0.1"
     yallist: "npm:^5.0.0"
-  checksum: 10c0/d4679609bb2a9b48eeaf84632b6d844128d2412b95b6de07d53d8ee8baf4ca0857c9331dfa510390a0727b550fd543d4d1a10995ad86cdf078423fbb8d99831d
+  checksum: 10c0/2f7a554817cca8e3068fe1c40cd979b60a13ec256515b9b4a88dad01c513caec20babb9ed34fb43049634d5a34f60f7778b732f93434cb5307538bc366eeb9cc
   languageName: node
   linkType: hard
 
